@@ -1,0 +1,1 @@
+open Command Prompt and type "echo %userprofile%".
